@@ -63,21 +63,16 @@
     "affirmation": "",
     "verse": ""
   },
-    "recommended_reading": {
-    "id": "recommended_reading",
+      "recommended_reading": {
+    "id": "recommended_list",
     "title": "Recommended Reading",
-    "titleStyle": "bold-italic",
     "body": [
       "Following are some books which have been a real blessing to us.",
-      "“Embraced by the Light”\n",
-      "“The Awakening Heart”\n",
-      "“The Ripple Effect”\nby Betty J. Eadie\n",
-      "“The Soul’s Remembrance”\nby Roy Mills\n",
-      "“Dying to be Me”\nby Anita Moorjani\n",
-      "“Humility”\n",
-      "“Absolute Surrender”\nby Andrew Murray\n",
-      "“No Greater Love”\n",
-      "“Do Something Beautiful for God”\nby Mother Teresa"
+      "***“Embraced by the Light”***\n***“The Awakening Heart”***\n***“The Ripple Effect”***\n\u2003\u2003by Betty J. Eadie",
+      "***“The Soul’s Remembrance”***\n\u2003\u2003by Roy Mills",
+      "***“Dying to be Me”***\n\u2003\u2003by Anita Moorjani",
+      "***“Humility”***\n***“Absolute Surrender”***\n\u2003\u2003by Andrew Murray",
+      "***“No Greater Love”***\n***“Do Something Beautiful for God”***\n\u2003\u2003by Mother Teresa"
     ]
   }
 }
